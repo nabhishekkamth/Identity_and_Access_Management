@@ -36,3 +36,10 @@ CONCLUSION
 Completed the Bash CTF and gained practical experience
 with Linux commands, file handling, encoding, checksums,
 service identification and network traffic analysis.
+
+
+Additional Testing Notes
+
+The identified flag categories were reviewed.
+Further confirmation and validation of the second flag category are required.
+Testing observations will be updated as additional verification is completed.
